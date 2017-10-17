@@ -1,6 +1,6 @@
 To be qualified as one of the most powerful project management and collaboration-equipped systems of today, JIRA brings on the table a multitude of unique features and functionalities. The platform can simultaneously be used for both internal and external project management, agile tracking, and software development, and has served over 40,000 international businesses during its 15 years of market excellence.
 
-But will [JIRA](https://mindmajix.com/jira-training) also meet the needs of your company? Let’s check:
+But will [JIRA Training](https://mindmajix.com/jira-training) also meet the needs of your company? Let’s check:
 
 ## A number-one choice for configuration
 
